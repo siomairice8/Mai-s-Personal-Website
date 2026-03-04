@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>STEM Fortitude</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f8f5f2;
+            color: #4b3832;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            text-align: center;
+            position: relative;
+        }
+
+        .badge {
+            background: #6b3e26;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-weight: 300;
+            margin-bottom: 30px;
+            font-size: 14px;
+            color: #7a5c4d;
+        }
+
+        .section {
+            margin: 25px 0;
+        }
+
+        .section h2 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            color: #6b3e26;
+        }
+
+        .favorite {
+            background: #f4e1d2;
+            padding: 12px;
+            border-radius: 12px;
+            font-size: 14px;
+        }
+
+        .verse {
+            font-size: 13px;
+            font-style: italic;
+            margin-top: 10px;
+            color: #5e463c;
+            line-height: 1.6;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #a1887f;
+        }
+
+        .choco {
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            font-size: 24px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="choco">🍫</div>
+
+        <div class="badge">STEM Fortitude | LNCHS</div>
+
+        <h1>Hello, I'm a STEM Student ✨</h1>
+        <p class="subtitle">
+            Learning. Growing. Trusting the process.
+        </p>
+
+        <div class="section">
+            <h2>MY FAVORITE FOOD</h2>
+            <div class="favorite">
+                Anything that is chocolate 🍫🤎
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>MY FAVORITE BIBLE VERSE</h2>
+            <div class="verse">
+                Matthew 6:34 — 
+                “Therefore do not worry about tomorrow, for tomorrow will worry about itself.
+                Each day has enough trouble of its own.”
+            </div>
+        </div>
+
+        <footer>
+            Made with calm faith & soft ambition 🌷
+        </footer>
+    </div>
+
+</body>
+</html>
